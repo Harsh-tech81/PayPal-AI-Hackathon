@@ -3,7 +3,7 @@
 > **PayPal AI Hackathon 2026 Production Edition**  
 > *"Verifying the human behind the screen through private episodic cognitive memory, not vulnerable device credentials."*
 
-[![Live Production App](https://img.shields.io/badge/Live%20App-paypal--shield--ai.vercel.app-0070ba?style=for-the-badge&logo=vercel&logoColor=white)](https://paypal-shield-ai.vercel.app)
+[![Live Production App](https://img.shields.io/badge/Live%20App-paypal--shield--ai.vercel.app-0070ba?style=for-the-badge&logo=vercel&logoColor=white)](https://payshield--ai.vercel.app)
 [![Next.js 15](https://img.shields.io/badge/Next.js%2015-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![React 19](https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Fastify 5](https://img.shields.io/badge/Fastify%205-000000?style=for-the-badge&logo=fastify&logoColor=white)](https://fastify.dev/)
@@ -20,7 +20,7 @@
 
 Access the live, fully interactive deployment hosted on Vercel:
 
-👉 **[https://paypal-shield-ai.vercel.app](https://paypal-shield-ai.vercel.app)**
+👉 **[https://payshield--ai.vercel.app](https://payshield--ai.vercel.app)**
 
 Explore instant transfers, zero-knowledge memory vault enrollment, real-time risk scoring, dynamic AI cognitive challenge evaluation, automated fraud lockdowns, and hardware biometric passkey recovery.
 
